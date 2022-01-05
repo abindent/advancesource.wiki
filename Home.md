@@ -16,19 +16,19 @@ Here are some steps you have to follow to run this app in your local computer
 
 # Cloning Repository
 ## If you are not using ssh run:
-                    git clone https://github.com/abindent/advancesource.git
+                    `git clone https://github.com/abindent/advancesource.git`
 ## For ssh run:
-                    git clone git@github.com:abindent/advancesource.git 
+                    `git clone git@github.com:abindent/advancesource.git`
 
 # Installing Dependencies
-                    pip install -r requirements.txt
-                    pip install pipenv `(If you want a virtual environment)`
-                    pipenv install -r requirements.txt `(If you have cloned our repository and installed pipenv)`
+                    `pip install -r requirements.txt`
+                    `pip install pipenv` (If you want a virtual environment)
+                    `pipenv install -r requirements.txt` (If you have cloned our repository and installed pipenv)
                     
 # Installing Redis Server 
- 1. Officially download from https://redis.io/download.
- 2. To install redis in windows refer to https://redis.com/ebook/appendix-a/a-3-installing-on-windows/a-3-2-installing-redis-on-window .
- 3. To download redis msi for macOS, Windows and Ubuntu refer to https://www.kindacode.com/article/how-to-install-redis-on-macos-windows-and-ubuntu .
+ 1. Officially download from `https://redis.io/download`.
+ 2. To install redis in windows refer to `https://redis.com/ebook/appendix-a/a-3-installing-on-windows/a-3-2-installing-redis-on-window` .
+ 3. To download redis msi for macOS, Windows and Ubuntu refer to `https://www.kindacode.com/article/how-to-install-redis-on-macos-windows-and-ubuntu` .
 
 # Run the code
 To start the app open in terminal and type `python manage.py runserver`
