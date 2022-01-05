@@ -15,15 +15,15 @@ Advancesource is a new project where we have tried to implement some of our idea
 Here are some steps you have to follow to run this app in your local computer
 
 # Cloning Repository
-## If you are not using ssh run
-                    `git clone https://github.com/abindent/advancesource.git`
+## If you are not using ssh run:
+                    git clone https://github.com/abindent/advancesource.git
 ## For ssh run:
-                    `git clone git@github.com:abindent/advancesource.git `
+                    git clone git@github.com:abindent/advancesource.git 
 
 # Installing Dependencies
-                    `pip install -r requirements.txt`
-                    `pip install pipenv (If you want a virtual environment)`
-                    `pipenv install -r requirements.txt (If you have cloned our repository and installed pipenv)`
+                    pip install -r requirements.txt
+                    pip install pipenv `(If you want a virtual environment)`
+                    pipenv install -r requirements.txt `(If you have cloned our repository and installed pipenv)`
                     
 # Installing Redis Server 
  1. Officially download from https://redis.io/download.
@@ -35,9 +35,6 @@ To start the app open in terminal and type `python manage.py runserver`
 
 ```
 
-### Jekyll Themes Copyright
-
-This page used Jekyll Themes.
 
 ### Support or Contact
 For support create an issue in the github repo.
